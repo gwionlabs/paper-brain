@@ -283,8 +283,8 @@ def s_pdfs(cx, t, d):
     box(cx, 640, 190, 560, 345, CARD, ta)
     folder_icon(cx, 670, 215, 0.8, GOLD, ta)
     text(cx, "02_LITERATURE / _raw / _pdf", 715, 240, 20, INK, ta, True, font=MONO)
-    names = ["2002_Katila & Ahuja_AMJ_Something old....pdf", "2010_Smith_SMJ_Ambidexterity in top....pdf",
-             "2018_Jacobides et al_SMJ_Towards a theory....pdf", "2020_Kapoor_SO_Ecosystems: broadening....pdf"]
+    names = ["2002_Katila & Ahuja_AMJ_Something old....pdf", "2005_Smith & Tushman_OS_Managing strategic....pdf",
+             "2018_Jacobides et al_SMJ_Towards a theory....pdf", "2018_Kapoor_JOD_Ecosystems broadening....pdf"]
     for i, n in enumerate(names):
         st = 0.8 + i * 0.6
         p = ease((t - st) / 0.7)
