@@ -1,0 +1,19 @@
+Paper Brain
+Copyright (c) 2026 Dr. Jana Thiel. All rights reserved except as licensed below.
+Developed under the Gwion Labs project.
+
+Required Notice: Copyright (c) 2026 Dr. Jana Thiel (Gwion Labs)
+
+This software and its documentation are licensed under the
+PolyForm Noncommercial License 1.0.0
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+In short (the license text above is what counts): you may use, copy and adapt this
+work free of charge for personal, teaching, academic and non-commercial research
+purposes, provided you keep this notice. Any commercial use requires prior written
+permission from the copyright holder.
+
+Third-party software: pdf_to_md.py uses PyMuPDF, which is not included here and is
+installed separately under its own license (GNU AGPL v3 or a commercial license from
+Artifex Software). The general "LLM wiki" pattern was described by Andrej Karpathy;
+this implementation, its texts, templates and scripts are original work.

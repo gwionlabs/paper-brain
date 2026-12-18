@@ -1,0 +1,4 @@
+pymupdf>=1.23        # pdf_to_md.py (full mode)
+# optional:
+# pymupdf4llm        # pdf_to_md.py --mode rich (tables, images)
+# python-docx        # DOCX input
