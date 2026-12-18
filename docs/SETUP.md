@@ -7,7 +7,10 @@ The AI needs to be able to **open your project folder**. Desktop and editor apps
 
 ---
 
-## A. Claude: easiest, nothing to install
+## A. Claude: recommended, easiest, nothing to install
+
+**Recommended especially for 20+ papers:** Claude can let several AI agents read your papers in parallel, which makes a
+large ingest much faster. Codex and Copilot may work through them one batch after another (see FIRST-BRAIN.md).
 
 You only need the Claude desktop app. Claude runs the scripts itself, and installs the one package they need (PyMuPDF, for turning PDFs into text).
 

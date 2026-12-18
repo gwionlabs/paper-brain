@@ -1,6 +1,7 @@
 # Your first paper brain, step by step
 
-About an hour for 10 papers, most of it your reading. Copy the prompts in *italics*; adjust the parts in `<…>`.
+Plan an afternoon for the first ingest. With 20 to 50 papers the AI works in batches, and it can take more than
+one session; most of the time is your reading. Copy the prompts in *italics*; adjust the parts in `<…>`.
 
 ## 1. Create the brain
 
@@ -12,7 +13,9 @@ The AI proposes the place, waits for your OK, and creates the folders and `wiki-
 
 ## 2. Add papers
 
-Copy 5–15 central PDFs into `02_LITERATURE/_raw/_pdf/`. Name them `Year_Authors_Journal_Title.pdf` if you can.
+Copy **all the papers that matter for this project** into `02_LITERATURE/_raw/_pdf/`: typically 20 to 50 for a
+thesis. Only this project's papers, not your whole library: the brain is sharper when everything in it is relevant.
+Name them `Year_Authors_Journal_Title.pdf` if you can.
 
 ## 3. Ingest
 
@@ -28,6 +31,20 @@ What happens:
    concept pages. **Read a few summaries now.** Then approve or edit the concept list.
 5. **Concept pages.** Synthesis across papers, checked against the full text.
 6. **Finish.** Final check, updated index, a list of open issues.
+
+### Many papers?
+
+- **Claude is recommended for a large ingest.** The Claude desktop app and Claude Code can run several AI agents in
+  parallel (the AI asks you first how many, e.g. 4 agents with 8 papers each). Each agent reads only its own batch
+  carefully, and 40 papers take about as long as 10.
+- **With Codex or Copilot, be aware:** depending on the version, they may not run agents in parallel. They then work
+  through the papers one batch after another: same result, but much slower. Plan for several sessions.
+- **Parallel agents use up your plan's allowance faster.** On a smaller plan, or if you keep hitting the limit, say:
+  *"Work in batches one after another, no parallel agents."*
+- The AI writes the summaries in batches of about 8 and reports after each batch.
+- If a session ends or you hit your AI tool's usage limit, open a new chat in the same folder and say
+  *"Continue the paper-brain ingest."* The AI checks which papers already have a page and carries on from there.
+- Read a handful of summaries early. If something is off (too long, wrong focus), say so before all 40 are written.
 
 ## 4. Use it
 

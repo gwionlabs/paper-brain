@@ -277,10 +277,10 @@ def s_create(cx, t, d):
 
 
 def s_pdfs(cx, t, d):
-    header(cx, t, 4, "Add 5 to 15 central papers", d)
+    header(cx, t, 4, "Add all the papers for your project", d)
     a = fade_all(t, d)
     ta = win(t, 0.3) * a
-    box(cx, 640, 190, 560, 300, CARD, ta)
+    box(cx, 640, 190, 560, 345, CARD, ta)
     folder_icon(cx, 670, 215, 0.8, GOLD, ta)
     text(cx, "02_LITERATURE / _raw / _pdf", 715, 240, 20, INK, ta, True, font=MONO)
     names = ["2002_Katila & Ahuja_AMJ_Something old....pdf", "2010_Smith_SMJ_Ambidexterity in top....pdf",
@@ -295,10 +295,13 @@ def s_pdfs(cx, t, d):
         s = 1 - 0.55 * p
         doc_icon(cx, x, y, s, ACC, a, "PDF")
         if p >= 1: text(cx, n, 700, ey + 22, 16, INK, a, font=MONO)
+    more = win(t, 3.3) * a
+    box(cx, 670, 472, 170, 38, (0.99, 0.95, 0.93), more, 19, stroke=None)
+    text(cx, "+ 36 more ...", 755, 498, 19, ACC, more, True, anchor="c")
     hint = win(t, 3.6) * a
-    text(cx, "Name them  Year_Authors_Journal_Title.pdf", 60, 560, 22, INK, hint, True)
-    text(cx, "so page names and citations come out clean.", 60, 592, 20, MUTED, hint)
-    caption(cx, t, "Start small. You can add papers later.", d, 4.6)
+    text(cx, "Name them  Year_Authors_Journal_Title.pdf", 60, 580, 22, INK, hint, True)
+    text(cx, "so page names and citations come out clean.", 60, 612, 20, MUTED, hint)
+    caption(cx, t, "Typically 20 to 50 for a thesis: this project only, not your whole library.", d, 4.6)
 
 
 def s_ingest(cx, t, d):

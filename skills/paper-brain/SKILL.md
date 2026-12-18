@@ -78,7 +78,10 @@ for the list of page names.
 - More than about 10 papers: if your tool can run parallel agents, they can work in parallel, 7 to 8 papers each.
   **Say how many agents and wait for the researcher's OK.** Give every agent the full template, the page list, the
   concept list, and **its own temp folder** (agents sharing a temp folder have overwritten each other's work, and one
-  summarized the wrong paper). Without parallel agents, work in batches of about 8 and report after each batch.
+  summarized the wrong paper). Without parallel agents, work in batches of about 8 and report after each batch, and
+  tell the researcher at the start how many batches that means and that it may take several sessions.
+- Parallel agents use the researcher's usage allowance faster. If they mention limits or a smaller plan, work
+  sequentially.
 - Each agent returns only a short digest per paper: takeaway, concepts, candidate concepts, tensions with other papers,
   problems (format at the end of `references/paper-summary.md`).
 
@@ -98,6 +101,10 @@ of summaries.
 
 **Step 7. Finish.** Run the check again. Update `wiki-index.md` (papers by theme, concepts by group, one line each).
 Report the new tensions, corrections, and thin concepts. Mark the pages as not validated until the researcher has read them.
+
+**Large corpora (20 to 50+ papers) and resuming:** a full ingest may span several sessions or hit usage limits. Work in
+batches, report after each, and keep the index current. When asked to continue, run `plan`: papers marked "done"
+already have a page; carry on with the rest. Never rewrite finished pages unless asked.
 
 **Adding papers later:** the same steps for the new papers only. Update the existing concept pages that they touch, and
 say what changed. A new paper often touches 10 to 15 pages.
