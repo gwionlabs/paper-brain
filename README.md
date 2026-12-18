@@ -16,7 +16,7 @@ for, and once to approve the list of concepts.
 
 📺 New here? Watch the 75-second explainer (no sound): 
 
-https://github.com/user-attachments/assets/160c77c3-159e-47f7-92e2-5af5acc9be7b
+https://github.com/user-attachments/assets/032f6d60-cc8a-40b7-a612-9b37462c0d10
 
 ---
 
