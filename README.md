@@ -14,7 +14,9 @@ answers with page numbers. The brain is plain text on your computer, so it works
 The AI organizes. **You read, judge, and own the ideas.** The AI stops twice to ask you: once to agree what the brain is
 for, and once to approve the list of concepts.
 
-> 📺 New here? Watch the 75-second explainer (no sound): [`docs/paper-brain-explainer.mp4`](docs/paper-brain-explainer.mp4)
+📺 New here? Watch the 75-second explainer (no sound): 
+
+https://github.com/user-attachments/assets/160c77c3-159e-47f7-92e2-5af5acc9be7b
 
 ---
 
@@ -42,7 +44,7 @@ templates/AGENTS.md         optional note for your project folder
 
    | You use… | What to do |
    |---|---|
-   | **Claude** (desktop app) | Upload `dist/paper-brain.zip` under **Customize → Skills**. Nothing else to install. |
+   | **Claude** (desktop app), *recommended* | Upload `dist/paper-brain.zip` under **Customize → Skills**. Nothing else to install. |
    | **ChatGPT** | Use the **Codex** app (sign in with ChatGPT). Double-click `Install-Mac.command` or `Install-Windows.bat`. |
    | **GitHub Copilot** | Use **VS Code**. Double-click `Install-Mac.command` or `Install-Windows.bat`. |
    | Microsoft 365 Copilot, or a browser-only chat | Not suitable: they can't open your folders. |
@@ -73,7 +75,7 @@ and citations then come out clean.
 
 ## Good habits
 
-- **Start small.** 5–15 central papers first. Add more later; the AI updates the pages they touch.
+- **Put in all the papers for this project** (typically 20–50 for a thesis), not your whole library. The AI works through them in batches; if a session ends, say *"Continue the paper-brain ingest."*
 - **Read the pages.** Summaries are interpretations. Before a claim goes into your thesis, check it in the paper.
   The AI marks doubtful points "(needs verification)".
 - **Write your own reading** into the brain ("Add my reading to the Katila page: …"). It is stored in your words,
