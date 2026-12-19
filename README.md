@@ -14,9 +14,21 @@ answers with page numbers. The brain is plain text on your computer, so it works
 The AI organizes. **You read, judge, and own the ideas.** The AI stops twice to ask you: once to agree what the brain is
 for, and once to approve the list of concepts.
 
-📺 New here? Watch the 75-second explainer (no sound): 
+📺 New here? Watch two short videos. They start muted, so click the speaker icon for sound. The narration uses an AI voice.
 
-https://github.com/user-attachments/assets/032f6d60-cc8a-40b7-a612-9b37462c0d10
+<table><tr><td width="50%">
+
+**1. Set up your brain** (84 seconds)
+
+[VIDEO 1 HERE](https://github.com/user-attachments/assets/d1488622-1a75-455a-a078-351c37c1c46e)
+
+</td><td width="50%">
+
+**2. Use your brain** (79 seconds)
+
+https://github.com/user-attachments/assets/fa9629a9-0d56-499f-8288-1fdde8478d80
+
+</td></tr></table>
 
 ---
 
