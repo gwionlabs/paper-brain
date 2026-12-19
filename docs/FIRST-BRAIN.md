@@ -48,6 +48,8 @@ What happens:
 
 ## 4. Use it
 
+📺 [79-second video: use your brain](paper-brain-use.mp4), from concept pages to your literature review (with sound, AI voice).
+
 Open `wiki-index.md` in any markdown viewer. [Obsidian](https://obsidian.md) (free) shows the `[[links]]` as clickable
 links and a graph. VS Code works too.
 
